@@ -1,10 +1,10 @@
 {
  "app": "IbisSpider",
- "version": "1.0.10",
- "installer_url": "https://github.com/ibisflame-del/ibis-releases/releases/download/spider-1.0.10/IbisSpider-Setup-1.0.10.exe",
- "sha256": "286f837d0f58336425abb5f98bbf8ca51ec88289e7e0fb96bfd256e01863d256",
- "size": 163695656,
- "notes": "Ibis Spider 1.0.10 — 🗜 Compile memory: Spider proves each book is fully in its memory (every passage, a checksum, and a search for its rarest words), then lets go of the copy it stored; your own files are never touched, and a book that doesn't pass keeps its file and says why; 📖 Read again with today's reader; locked PDFs open, maths letters and very long books read properly; Writing Studio: facts a scene repeats stay tied to it; fixes. Same file as on itch.io.",
- "published": "2026-11-17",
- "signature": "dba81af9db208e10381a6c2b6f144d6fb49a5e3d78c10b97e0155b0f9421f633dda431a710fa8bc71a00a6a1263740e2b9ba6c63a503c775af144be973462a08"
+ "version": "1.0.11",
+ "installer_url": "https://github.com/ibisflame-del/ibis-releases/releases/download/spider-1.0.11/IbisSpider-Setup-1.0.11.exe",
+ "sha256": "3d92f8cbadca9d245eda28e3305aa57bc232e463a088aca2e8905bab45d8d919",
+ "size": 166241418,
+ "notes": "Ibis Spider 1.0.11 — 🧠 a new brain: it remembers what you tell it across chats, keeps your corrections, says where in your books it found something and says 'not in my memory' instead of making things up; 👍/👎 feed it; Writing Studio: books researched from your own library with the book and page, written one chapter at a time, and a 💬 chat inside the Studio; fixes. Same file as on itch.io.",
+ "published": "2026-12-07",
+ "signature": "30fdfd3631432a430a3d5fcd63aaa45a3bf407c50ce23e9e752c37bfa6a12b6f7c4cd0d74b5a676cd6a4d79b125d6b042d369149754378c8c07ff53d9e6a9207"
 }
