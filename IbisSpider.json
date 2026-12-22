@@ -1,10 +1,10 @@
 {
  "app": "IbisSpider",
- "version": "1.0.12",
- "installer_url": "https://github.com/ibisflame-del/ibis-releases/releases/download/spider-1.0.12/IbisSpider-Setup-1.0.12.exe",
- "sha256": "0c55471fdaf0e1f7b2367afae87f4f07bdfd8b0dce4a0dbfb79fc70933e4c615",
- "size": 324462697,
- "notes": "Ibis Spider 1.0.12 — 🖼 the pictures come with the words: Spider finds the pictures in your PDF books (quietly, at lowest priority) and shows them under search results, answers and the book text; click one for its whole page with the book's own printed page number. Reads picture-only slides on your PC and checks what a file really is, not its name. 🌐 English or Español for all of Spider's words, and Translate page for book passages, offline. Asks once about update checks. Updater fixes. Same file as on itch.io.",
- "published": "2026-12-20",
- "signature": "ce5119e890eb31ec1bd3f3fbc1eebc2637be607aeb9f5dc58cb1a295d9802727cdc066e326f0ca05d0577e76880347cb32e5da62b0df5ecafe1a645690105200"
+ "version": "1.0.13",
+ "installer_url": "https://github.com/ibisflame-del/ibis-releases/releases/download/spider-1.0.13/IbisSpider-Setup-1.0.13.exe",
+ "sha256": "d40aba9675a636beab69ebb24de684ed07bc51f9e04b2c0a5698ad14a89668ea",
+ "size": 325079550,
+ "notes": "Ibis Spider 1.0.13 — 📖 Spider studies your books: pick books, pick a model, press Start. She reads each one piece by piece like a person, tests herself, and keeps what she learned; chat then uses it with the book's own pages. Measured on a sealed exam: right place for 47 of 48 questions on studied books (25 of 48 unstudied), and all 8 trick questions answered 'not in the books'. Stop any time; a checked memory backup before every study. Fixes: chat now uses the study notes; Stop tells the truth. Same file as on itch.io.",
+ "published": "2026-12-22",
+ "signature": "118415b9fcaaf1e5b9ef2a37acc1289e15257cf4f08eb11a74857d4ecea6ffda8b8aa057645ce4dad2bdf077f0e5c0be7d8f04ae0cf85a78c4b6c74dc9767406"
 }
