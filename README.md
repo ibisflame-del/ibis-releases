@@ -13,7 +13,7 @@ This repository holds only the finished installers and the small signed files th
 
 Each app has its own page with screenshots, videos, install steps and the devlog. Start there:
 
-- **Ibis Spider**: a free AI that reads your own books and answers with the page number, shows the pictures with the words, and remembers what you tell it.
+- **Ibis Spider**: a free AI that reads your own books and answers with the page number, shows the pictures with the words, studies the books you pick, and remembers what you tell it.
   → **https://ibisflame.itch.io/ibis-spider**
 - **Ibis Quantized Containers (IQC)**: put your programs and AI models in locked boxes on Windows. Measure them, shrink them (undo any time), and keep your keys safe. Free.
   → **https://ibisflame.itch.io/ibis-quantized-containers**
@@ -55,7 +55,7 @@ The two public signing keys built into the apps:
 In PowerShell, in the folder where the installer is:
 
 ```powershell
-Get-FileHash .\IbisSpider-Setup-1.0.12.exe -Algorithm SHA256
+Get-FileHash .\IbisSpider-Setup-1.0.13.exe -Algorithm SHA256
 ```
 
 The hash must match the `sha256` in that app's release file and the fingerprint on its itch.io page.
