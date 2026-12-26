@@ -1,10 +1,10 @@
 {
  "app": "DrFrankenstein",
- "version": "0.1.2",
- "installer_url": "https://github.com/ibisflame-del/ibis-releases/releases/download/lab-0.1.2/DrFrankenstein-Setup-0.1.2.exe",
- "sha256": "8505eda06628cbcc3198766eba25bccfaae1eb9701bf0427680c78da10b0bfae",
- "size": 34417724,
- "notes": "Dr. Frankenstein's Reanimation Labs 0.1.2 — the first public release: a free lab that teaches an AI model YOUR material on your own PC. The Dataset Forge, a planner that does the memory maths for your card, one-button LoRA/QLoRA training with before/after proof, export to Ollama and IQC, and it updates itself from signed releases.",
- "published": "2026-10-30",
- "signature": "c314d3e2016818997fce9d6a796425b73508338a22518bf400b2fd98718c7ec453715bc7cf25fdc8fdb5538cc3ba8f609a6ce64c4d2d8d2e5fcb22bdfa1b8202"
+ "version": "0.1.3",
+ "installer_url": "https://github.com/ibisflame-del/ibis-releases/releases/download/lab-0.1.3/DrFrankenstein-Setup-0.1.3.exe",
+ "sha256": "401f1d737b94cbc4abc57a6c5cd5a126e3f955377a535bdd94a04acd3b68a0b5",
+ "size": 491981297,
+ "notes": "Dr. Frankenstein's Reanimation Labs 0.1.3 - the lab remembers: its chat keeps your earlier talks and its own work (creatures, datasets, their measured numbers) and says so when it doesn't know (always on; FORGET really forgets). Every button and message in English or Spanish from the 🌐 menu, plus a page translator that runs on your PC. Setup now installs Microsoft WebView2 on Windows 10 when it is missing and carries Microsoft's C++ runtime. Your datasets, creatures and settings are kept.",
+ "published": "2026-12-26",
+ "signature": "d1c4d487fc85c7d96771bb4b4ff08d8744c726007db7e6bb53e2fbf2b2108837c708df762d3610893b3b056421a6bbb8d3753a81b746e5f31a28a9fd3230e406"
 }
