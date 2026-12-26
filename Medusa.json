@@ -1,10 +1,10 @@
 {
  "app": "Medusa",
- "version": "0.1.4",
- "installer_url": "https://github.com/ibisflame-del/ibis-releases/releases/download/medusa-0.1.4/Medusa-Setup-0.1.4.exe",
- "sha256": "750a494dbe5fc821b33921416b290305f008ee31b74ce3091aad9b91aecc942b",
- "size": 62753882,
- "notes": "MEDUSA 0.1.4 - the comic critic: she checks every comic panel from Ibis Spider (counted checks plus a jury of two vision models you pick; only checks that passed a fair test decide) and redraws the ones that didn't pass. Also new since 0.1.2: her own personality and built-in voice, and the sound shelf works with kenney.nl again. The installer now includes NumPy.",
- "published": "2026-11-17",
- "signature": "3d024c66f7f03d4e20138211281ec4fb8b0648b32dde31b6c28096c1447eaa30bc35b4923e87d738d5b0520b749311a9f0f18415afe4b599cf074362bf557b0a"
+ "version": "0.2.0",
+ "installer_url": "https://github.com/ibisflame-del/ibis-releases/releases/download/medusa-0.2.0/Medusa-Setup-0.2.0.exe",
+ "sha256": "33a7d9e57b3d971f402b12aa97a1159293c6415a3fcf55e51f8845ddbdcb614f",
+ "size": 510229584,
+ "notes": "MEDUSA 0.2.0 - her brain: she remembers your earlier chats and says so when she doesn't know (always on; FORGET really forgets). Every button and message in English or Spanish from the 🌐 menu, plus a page translator that runs on your PC. The tools Tool Builder makes run behind a wall: no access to your files, the internet or your local network. Setup now installs Microsoft WebView2 on Windows 10 when it is missing and carries Microsoft's C++ runtime. Your projects, chats and settings are kept.",
+ "published": "2026-12-25",
+ "signature": "154d4f2666c7cfdd9104c0a781347542eef703badb69d55988977fb3011bf7a99d4b8e050e299cc08d86dfda58669e3a85f63d8d7760bff6c760ebe79d077e0f"
 }
