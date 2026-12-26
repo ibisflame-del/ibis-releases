@@ -18,7 +18,8 @@ Each app has its own page with screenshots, videos, install steps and the devlog
 - **Ibis Quantized Containers (IQC)**: put your programs and AI models in locked boxes on Windows. Measure them, shrink them (undo any time), and keep your keys safe. Free.
   → **https://ibisflame.itch.io/ibis-quantized-containers**
 - **MEDUSA**: a free creative suite that runs on your own PC: video, sound, photos, lettering, and AI pictures, video and
-  voices with the models you choose.
+  voices with the models you choose. She remembers your earlier chats, speaks English or Español, and the tools she builds
+  for you run behind a wall.
   → **https://ibisflame.itch.io/medusa**
 - **IBIS-CODER**: a free AI coder you can watch: a real code editor and an AI coder on the model you pick.
   → **https://ibisflame.itch.io/ibiscoder**
