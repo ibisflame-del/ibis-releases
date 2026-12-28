@@ -1,10 +1,10 @@
 {
  "app": "IbisSpider",
- "version": "1.0.13",
- "installer_url": "https://github.com/ibisflame-del/ibis-releases/releases/download/spider-1.0.13/IbisSpider-Setup-1.0.13.exe",
- "sha256": "d40aba9675a636beab69ebb24de684ed07bc51f9e04b2c0a5698ad14a89668ea",
- "size": 325079550,
- "notes": "Ibis Spider 1.0.13 — 📖 Spider studies your books: pick books, pick a model, press Start. She reads each one piece by piece like a person, tests herself, and keeps what she learned; chat then uses it with the book's own pages. Measured on a sealed exam: right place for 47 of 48 questions on studied books (25 of 48 unstudied), and all 8 trick questions answered 'not in the books'. Stop any time; a checked memory backup before every study. Fixes: chat now uses the study notes; Stop tells the truth. Same file as on itch.io.",
- "published": "2026-12-22",
- "signature": "118415b9fcaaf1e5b9ef2a37acc1289e15257cf4f08eb11a74857d4ecea6ffda8b8aa057645ce4dad2bdf077f0e5c0be7d8f04ae0cf85a78c4b6c74dc9767406"
+ "version": "1.0.14",
+ "installer_url": "https://github.com/ibisflame-del/ibis-releases/releases/download/spider-1.0.14/IbisSpider-Setup-1.0.14.exe",
+ "sha256": "5ac28ef68d08fca409330c571b78c4b81cedb624adbba1c5c67f37b93eaf1c4b",
+ "size": 625566687,
+ "notes": "Ibis Spider 1.0.14 — it works on a brand-new PC. Setup now brings what a fresh Windows lacks (Microsoft's WebView2 and C++ runtime), gets Ollama from ollama.com when winget is missing (only if signed by Ollama Inc.), and Spider checks web certificates with Windows itself. Fixed: a window that could stay white after an update was undone, and a file save that now and then failed while Spider's own screen read the same file (1.0.13 has it too). Tested on fresh Windows 10 and 11, update + rollback on both. Honest: download ~597 MB; after an undone update on an old PC with a hard disk, Spider can take 15-20 min to open (Windows Defender re-checks its files). Same file as on itch.io.",
+ "published": "2026-12-28",
+ "signature": "6be43ceae5561d0eb0c4ea4f7847a181bba7beb1383089c7e21a065a522073a4da785ad730426390e1d072820b0681e906a125cd45501692223aeb43ab7d9503"
 }
