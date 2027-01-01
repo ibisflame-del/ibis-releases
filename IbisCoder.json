@@ -1,10 +1,10 @@
 {
  "app": "IbisCoder",
- "version": "0.1.1",
- "installer_url": "https://github.com/ibisflame-del/ibis-releases/releases/download/coder-0.1.1/IbisCoder-Setup-0.1.1.exe",
- "sha256": "5bb175371022bf0e236330a13a1c3078d7a1313cbeef409b471807bd4ec3d12b",
- "size": 37529944,
- "notes": "IBIS-CODER 0.1.1 — the first public release: a free AI coder you can watch, on your own PC. A real code editor, an AI coder on the model you pick (Ollama or a cloud service), a test robot, your own coding books, and it updates itself from signed releases.",
- "published": "2026-10-30",
- "signature": "f0aab79d20dcf5d7f03ba0329c6e7e554923823bd5fccf465124dc9070524d46f87334913cf912a70a62ae44bce4b05ca22a720f751c516e1bd01d63654e2d02"
+ "version": "0.3.0",
+ "installer_url": "https://github.com/ibisflame-del/ibis-releases/releases/download/coder-0.3.0/IbisCoder-Setup-0.3.0.exe",
+ "sha256": "4aa5c3a3d62315d8f36ab69d872c3b505b8eec720319e2a27a3d83bdd4a28254",
+ "size": 492532592,
+ "notes": "IBIS-CODER 0.3.0: a code reviewer checks the AI's work, a receipt of everything it did, fixes proven by a test, undo a whole job, plan first, project map and rules, tab autocomplete, My exam, explain this change, model picks that were measured, and the wall (the AI's commands run in a box). 0.2.0 was never released, so 0.1.1 updates straight to 0.3.0.",
+ "published": "2027-01-01",
+ "signature": "2cc50ec0a7d08e6c2c712b6d1e30d54e66dae463a26a3462f76dcac6fd6a93d1f5c8d24bd881b500943694f9afe082836292fc1352db9e65c7097c54734efc0a"
 }
