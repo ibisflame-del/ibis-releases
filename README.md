@@ -21,7 +21,8 @@ Each app has its own page with screenshots, videos, install steps and the devlog
   voices with the models you choose. She remembers your earlier chats, speaks English or Español, and the tools she builds
   for you run behind a wall.
   → **https://ibisflame.itch.io/medusa**
-- **IBIS-CODER**: a free AI coder you can watch: a real code editor and an AI coder on the model you pick.
+- **IBIS-CODER**: a free AI coder you can watch: a real code editor and an AI coder on the model you pick. A separate
+  reviewer checks its work, a fix counts only when a test proves it, and its commands run behind a wall (new in 0.3.0).
   → **https://ibisflame.itch.io/ibiscoder**
 - **Dr. Frankenstein's Reanimation Labs**: train an AI model on your own material, on your own PC. Free. It remembers your
   earlier chats and its own work, and speaks English or Español.
